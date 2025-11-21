@@ -22,11 +22,3 @@ It consists of multiple services, including:
 - **Maven**  
 
 ---
-
-## ⚙️ Setup and Installation  
-
-### 1️. Clone the Repository  
-Clone the project from GitHub and navigate to the project directory.  
-```sh
-git clone <your-repo-url>  
-cd <your-project-folder>
